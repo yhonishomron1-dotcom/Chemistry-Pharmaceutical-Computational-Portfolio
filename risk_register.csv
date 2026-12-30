@@ -1,0 +1,25 @@
+id,name,cas,h,vol,qty,freq,vent,cls,cabinet,sds,H,E,risk,level,controls
+1,Acetonitrile,75-05-8,H225 H302+H312+H332 H319,high,20.0,daily,bench,flammable,Flammables-1,2024-03-01,3,5,15,High,Flammables cabinet; remove ignition sources
+2,Methanol,67-56-1,H225 H301+H311+H331 H370,high,20.0,daily,bench,flammable,Flammables-1,2023-11-15,4,5,20,Very high,Move work to fume cupboard/LEV; Flammables cabinet; remove ignition sources; Locked storage; spill kit; restricted access
+3,Acetone,67-64-1,H225 H319 H336,high,5.0,weekly,bench,flammable,Flammables-1,2024-05-20,3,4,12,High,Flammables cabinet; remove ignition sources
+4,Dichloromethane,75-09-2,H315 H319 H336 H351 H373,high,2.5,weekly,fume_hood,general,Flammables-1,2022-06-10,4,3,12,High,Consider substitution; restrict access; review health surveillance
+5,Ethanol,64-17-5,H225 H319,high,10.0,daily,bench,flammable,Flammables-1,2024-08-01,3,5,15,High,Flammables cabinet; remove ignition sources
+6,Toluene,108-88-3,H225 H304 H315 H336 H361d H373 H411,high,2.5,monthly,fume_hood,flammable,Flammables-1,2021-09-30,4,2,8,Medium,Consider substitution; restrict access; review health surveillance; Flammables cabinet; remove ignition sources
+7,n-Hexane,110-54-3,H225 H304 H315 H336 H361f H373 H411,high,2.5,monthly,fume_hood,flammable,Flammables-1,2024-01-12,4,2,8,Medium,Consider substitution; restrict access; review health surveillance; Flammables cabinet; remove ignition sources
+8,Tetrahydrofuran,109-99-9,H225 H302 H319 H335 H336 H351,high,2.5,weekly,fume_hood,flammable,Flammables-1,2024-02-02,4,3,12,High,Consider substitution; restrict access; review health surveillance; Flammables cabinet; remove ignition sources
+9,Diethyl ether,60-29-7,H224 H302 H336,high,1.0,monthly,fume_hood,flammable,Flammables-1,2023-03-03,4,2,8,Medium,Flammables cabinet; remove ignition sources
+10,Isopropanol,67-63-0,H225 H319 H336,high,10.0,daily,bench,flammable,Flammables-1,2025-01-10,3,5,15,High,Flammables cabinet; remove ignition sources
+11,Ethyl acetate,141-78-6,H225 H319 H336,high,5.0,weekly,bench,flammable,Flammables-1,2024-09-09,3,4,12,High,Flammables cabinet; remove ignition sources
+12,Hydrochloric acid 37%,7647-01-0,H290 H314 H335,medium,2.5,weekly,fume_hood,acid,Acids-1,2024-04-04,4,2,8,Medium,"Eye/face protection, chemical gloves, eyewash"
+13,Sulfuric acid 98%,7664-93-9,H290 H314,low,2.5,monthly,bench,acid,Acids-1,2022-12-12,4,2,8,Medium,"Eye/face protection, chemical gloves, eyewash"
+14,Phosphoric acid 85%,7664-38-2,H290 H314,low,2.5,weekly,bench,acid,Acids-1,2025-02-02,4,2,8,Medium,"Eye/face protection, chemical gloves, eyewash"
+15,Trifluoroacetic acid,76-05-1,H314 H332 H412,high,0.5,weekly,fume_hood,acid,Acids-1,2024-06-06,4,2,8,Medium,"Eye/face protection, chemical gloves, eyewash"
+16,Formic acid,64-18-6,H226 H302 H314 H331,high,1.0,daily,fume_hood,acid,Acids-1,2023-10-10,4,3,12,High,"Flammables cabinet; remove ignition sources; Eye/face protection, chemical gloves, eyewash; Locked storage; spill kit; restricted access"
+17,Acetic acid glacial,64-19-7,H226 H314,high,2.5,weekly,bench,acid,Acids-1,2024-07-07,4,4,16,Very high,"Move work to fume cupboard/LEV; Flammables cabinet; remove ignition sources; Eye/face protection, chemical gloves, eyewash"
+18,Sodium hydroxide,1310-73-2,H290 H314,low,1.0,weekly,bench,base,Bases-1,2025-03-03,4,2,8,Medium,"Eye/face protection, chemical gloves, eyewash"
+19,Ammonia solution 25%,1336-21-6,H314 H335 H400,high,1.0,monthly,fume_hood,base,Acids-1,2024-11-11,4,2,8,Medium,"Eye/face protection, chemical gloves, eyewash"
+20,Sodium azide,26628-22-8,H300 H310 H373 H410,low,0.1,monthly,bench,azide,Acids-1,2020-08-08,5,2,10,High,Locked storage; spill kit; restricted access
+21,Formaldehyde 37%,50-00-0,H301+H311+H331 H314 H317 H341 H350,medium,1.0,monthly,fume_hood,toxic,Toxics-1,2024-10-10,5,2,10,High,"Consider substitution; restrict access; review health surveillance; Eye/face protection, chemical gloves, eyewash; Locked storage; spill kit; restricted access"
+22,Acrylamide,79-06-1,H301 H312+H332 H315 H319 H317 H340 H350 H361f H372,low,0.25,monthly,bench,toxic,Toxics-1,2023-01-01,5,2,10,High,Consider substitution; restrict access; review health surveillance; Locked storage; spill kit; restricted access
+23,Potassium permanganate,7722-64-7,H272 H302 H314 H410,low,0.5,monthly,bench,oxidiser,Oxidisers-1,2024-12-12,4,2,8,Medium,"Eye/face protection, chemical gloves, eyewash; Segregate from flammables and organics"
+24,Sodium chloride,7647-14-5,,low,5.0,daily,bench,general,General-1,2025-06-06,1,3,3,Low,Standard laboratory controls

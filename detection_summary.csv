@@ -1,0 +1,6 @@
+scenario,SPC 3-in-row,SPC 3-in-row (pre-fault false),SPC single point,SPC single point (pre-fault false),Low-temp alarm (<48 C),Low-temp alarm (<48 C) (pre-fault false),Energy residual,Energy residual (pre-fault false),Heater saturation,Heater saturation (pre-fault false)
+normal,-,0,+75 min,1,-,0,-,0,-,0
+disturbance,-,4,+75 min,9,-,0,-,0,-,0
+efficiency,+2 min,0,+0 min,1,-,0,+2 min,0,-,0
+capacity,+2 min,0,+0 min,1,+2 min,0,-,0,+4 min,0
+open_loop_fault,+2 min,0,+0 min,3,+1 min,0,+2 min,0,-,0

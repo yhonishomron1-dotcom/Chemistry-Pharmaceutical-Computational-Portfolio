@@ -1,0 +1,7 @@
+parameter,result,criterion,met
+Linearity: R2,0.99989,>= 0.999,True
+Lack-of-fit test p,0.456,> 0.05,True
+Residual normality (Shapiro p),0.014,> 0.05,False
+Repeatability RSD (n=6),0.94 %,<= 2.0 %,True
+Intermediate precision RSD,1.00 %,<= 3.0 %,True
+Mean recovery (n=9),100.2 %,98.0-102.0 %,True
